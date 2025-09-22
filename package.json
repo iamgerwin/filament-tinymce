@@ -1,0 +1,25 @@
+{
+  "name": "filament-tinymce",
+  "version": "1.0.0",
+  "description": "TinyMCE editor field for Filament",
+  "main": "resources/js/filament-tinymce.js",
+  "scripts": {
+    "dev": "npm run build -- --watch",
+    "build": "esbuild resources/js/filament-tinymce.js --bundle --outfile=resources/dist/filament-tinymce.js --minify && npm run build:css",
+    "build:css": "npx tailwindcss -i resources/css/filament-tinymce.css -o resources/dist/filament-tinymce.css --minify"
+  },
+  "keywords": [
+    "filament",
+    "tinymce",
+    "laravel"
+  ],
+  "author": "iamgerwin",
+  "license": "MIT",
+  "devDependencies": {
+    "alpinejs": "^3.13.5",
+    "autoprefixer": "^10.4.17",
+    "esbuild": "^0.20.0",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1"
+  }
+}
