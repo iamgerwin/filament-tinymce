@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.tox-tinymce {
+    @apply rounded-lg border border-gray-300 dark:border-gray-700;
+}
+
+.tox.tox-tinymce.tox-fullscreen {
+    @apply z-[9999];
+}
+
+.tox-statusbar {
+    @apply rounded-b-lg;
+}
+
+.tox-toolbar {
+    @apply rounded-t-lg;
+}
